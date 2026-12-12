@@ -7,5 +7,5 @@ city: Campbellville
 street: Guelph Line
 housenumber: "11586"
 phone: ""
-opening_hours: seasonal
+opening_hours: '"seasonal"'
 website: ""

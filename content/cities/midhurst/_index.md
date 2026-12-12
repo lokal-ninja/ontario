@@ -1,6 +1,6 @@
 ---
 title: Midhurst
 url: /midhurst/
-latitude: 44.435
-longitude: -79.731
+latitude: 44.444
+longitude: -79.737
 ---

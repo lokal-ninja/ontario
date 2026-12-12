@@ -1,6 +1,6 @@
 ---
 title: Innisfil
 url: /innisfil/
-latitude: 44.302
-longitude: -79.682
+latitude: 44.317
+longitude: -79.541
 ---
