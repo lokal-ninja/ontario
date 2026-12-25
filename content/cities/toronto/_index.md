@@ -1,6 +1,6 @@
 ---
 title: Toronto
 url: /toronto/
-latitude: 43.655
-longitude: -79.459
+latitude: 43.653
+longitude: -79.452
 ---

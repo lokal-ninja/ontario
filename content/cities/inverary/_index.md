@@ -1,6 +1,6 @@
 ---
 title: Inverary
 url: /inverary/
-latitude: 44.396
+latitude: 44.395
 longitude: -76.474
 ---
